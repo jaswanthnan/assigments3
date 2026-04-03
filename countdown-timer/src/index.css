@@ -1,0 +1,106 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full screen center */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+
+  /* Smooth modern background */
+  background: linear-gradient(135deg, #b18aae, #9f8c91);
+}
+
+/* Main card */
+.app-container {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  width: 340px;
+  text-align: center;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Title */
+h2 {
+  margin-bottom: 20px;
+  color: #11a8a8;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Timer */
+h1 {
+  font-size: 50px;
+  margin: 20px 0;
+  color: #222;
+}
+
+/* Buttons container */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* START (Green) */
+.start-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+/* PAUSE (Orange) */
+.pause-btn {
+  background-color: #ff9800;
+  color: white;
+}
+
+/* RESET (Red) */
+.reset-btn {
+  background-color: #e53935;
+  color: white;
+}
+
+/* Hover */
+button:hover:not(:disabled) {
+  transform: scale(1.08);
+  opacity: 0.9;
+}
+
+/* Disabled */
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Time up */
+h3 {
+  margin-top: 15px;
+  color: #e53935;
+}
