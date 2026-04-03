@@ -1,18 +1,109 @@
-# React + Vite
+# Countdown Timer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and elegant countdown timer application built with React and Vite. Start, pause, and reset a countdown with a clean user interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- ⏱️ **Countdown Timer** - Set and run a countdown timer
+- ⏸️ **Pause/Resume** - Pause the timer and resume it later
+- 🔄 **Reset** - Reset the timer to start over
+- 📱 **Responsive Design** - Works on desktop and mobile devices
+- ⚡ **Fast Performance** - Built with Vite for optimized performance
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- **React** - UI library
+- **JavaScript** - Core functionality
+- **Vite** - Build tool and dev server
+- **CSS** - Styling
+- **React Hooks** - State management with custom `useCountdown` hook
 
-Note: This will impact Vite dev & build performances.
+## Project Structure
 
-## Expanding the ESLint configuration
+```
+countdown-timer/
+├── src/
+│   ├── components/
+│   │   ├── TimerControls.jsx    # Play, Pause, Reset buttons
+│   │   └── TimerDisplay.jsx     # Timer display and countdown logic
+│   ├── hooks/
+│   │   └── useCountdown.js      # Custom hook for countdown logic
+│   ├── App.jsx                  # Main app component
+│   ├── App.css                  # App styles
+│   ├── index.css                # Global styles
+│   └── main.jsx                 # Entry point
+├── public/                      # Static assets
+├── package.json                 # Project dependencies
+├── vite.config.js              # Vite configuration
+├── eslint.config.js            # ESLint configuration
+└── index.html                  # HTML template
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation
+
+1. Clone or navigate to the project directory:
+```bash
+cd countdown-timer
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+## Usage
+
+### Development Server
+
+Start the development server:
+```bash
+npm run dev
+```
+
+The app will be available at `http://localhost:5173`
+
+### Build for Production
+
+Build the project:
+```bash
+npm run build
+```
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+## How to Use the Timer
+
+1. **Set Time** - Enter the number of seconds in the input field
+2. **Start** - Click the Start/Play button to begin the countdown
+3. **Pause** - Click Pause to temporarily stop the countdown
+4. **Resume** - Click Play again to continue from where you paused
+5. **Reset** - Click Reset to clear the timer and start over
+
+## Components
+
+### `TimerDisplay.jsx`
+Displays the current countdown time and manages the timer logic.
+
+### `TimerControls.jsx`
+Provides buttons to start, pause, and reset the timer.
+
+### `useCountdown.js`
+Custom React hook that handles the countdown logic and state management.
+
+## Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
